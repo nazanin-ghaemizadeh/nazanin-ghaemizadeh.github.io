@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سامانه مهندسی خودرو | BAMCO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="layout">
+<aside id="sidebar">
+ <div class="brand"><div class="brand-mark">B</div><div><strong>خودروسازان بم</strong><small>BAMCO ENGINEERING</small></div></div>
+ <div class="vehicle"><span class="veh-dot"></span><div><b>BAC X3 PRO</b><small>پلتفرم NX21 · ساختار تولید</small></div></div>
+ <nav id="nav">
+  <button data-view="overview" class="active"><span class="navico">◫</span> داشبورد</button>
+  <button data-view="parts"><span class="navico">▤</span> بانک قطعات</button>
+  <button data-view="tree"><span class="navico">⌘</span> سیستم‌ها و زیرسیستم‌ها</button>
+  <button data-view="review"><span class="navico">✓</span> کنترل تطبیق <span id="reviewCount" class="navcount"></span></button>
+  <button data-view="sources"><span class="navico">▱</span> منابع و مستندات</button>
+ </nav>
+ <div class="side-head">ساختار خودرو</div><div id="sideTree" class="side-tree"></div>
+ <div class="side-foot"><span>نسخه ۱ · مدیریت ساختار محصول</span><small>مهندسی توسعه و تکوین محصول</small></div>
+</aside>
+<main>
+ <header class="topbar"><div class="breadcrumb"><button id="menuToggle" aria-label="باز کردن منو">☰</button><span>مهندسی خودرو</span><span class="slash">/</span><b id="pageCrumb">داشبورد</b></div><div class="top-actions"><span class="live"><i></i> BOM تولید</span><button class="btn ghost" id="backupBtn">پشتیبان</button></div></header>
+ <div id="content" class="content" aria-live="polite"><div class="loading">در حال بارگذاری اطلاعات …</div></div>
+</main>
+</div>
+<dialog id="detail"><div class="dialog-body" id="detailBody"></div></dialog>
+<dialog id="backup"><div class="dialog-body"><div class="dialog-head"><h2>پشتیبان و بازیابی</h2><button class="icon-btn close-dialog" aria-label="بستن">×</button></div><p>طبقه‌بندی تأییدشده و یادداشت‌ها در همین مرورگر ذخیره می‌شوند. برای انتقال یا نگهداری، فایل پشتیبان را دانلود کنید.</p><div class="backup-actions"><button class="btn primary" id="saveBackup">دانلود پشتیبان بازبینی (JSON)</button><label class="btn ghost file-btn">بازیابی پشتیبان<input type="file" id="loadBackup" accept=".json,application/json"></label><button class="btn ghost" id="exportAll">خروجی کل بانک قطعات (JSON)</button></div><p class="note">این نسخه پایگاه داده مشترک و ورود چندکاربره ندارد؛ بازیابی فقط روی مرورگر فعلی انجام می‌شود.</p></div></dialog>
+<div id="toast" role="status"></div>
+<script src="app.js" defer></script>
+</body></html>
